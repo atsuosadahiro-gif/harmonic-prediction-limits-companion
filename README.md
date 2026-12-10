@@ -1,5 +1,5 @@
 # Arithmetic Prediction Limits
-## Computational Companion
+## Research Companion
 
 Companion to Atsuo Sadahiro,
 *Arithmetic Prediction Limits for Harmonic Modes under Initial Coordinate Budgets*.
@@ -7,21 +7,23 @@ Companion to Atsuo Sadahiro,
 - Hexagon submission: 2612.01025
 - Version: v1.0.0-RC1
 - ORCID: 0009-0007-0245-0426
+- [Zenodo DOI](https://doi.org/10.5281/zenodo.25058833)
+- [GitHub Release](https://github.com/atsuosadahiro-gif/harmonic-prediction-limits-companion/releases/tag/manuscript-v1.0.0-RC1)
 
-## Research Scope
+## Manuscript
 
-Arithmetic prediction limits for harmonic modes under initial coordinate budgets.
+The preprint is publicly available on GitHub and Zenodo.
 
 ## Reproducibility
 
-The original computational archive has not yet been recovered for public release.
+The original computational archive is currently unavailable. This is a manuscript-only release.
 
 ## Verification Scope
 
-Internal analytical reviews and finite computational checks do not constitute formal proof verification or independent human expert peer review.
+Independent human expert peer review and formal proof verification have not been completed.
 
-Generative AI was extensively used.
+This work was primarily AI-generated.
 
-## Archive
+## License
 
-Zenodo DOI pending.
+Manuscript: CC BY 4.0
